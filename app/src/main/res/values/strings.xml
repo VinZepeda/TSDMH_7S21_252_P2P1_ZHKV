@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">TSDMH_7S21_252_P2P1_ZHKV</string>
+    <string name="p1titulo">Preguntas</string>
+    <string name="img1descrip">segundopar</string>
+    <string name="img2descrip">segp</string>
+
+    <string name="pregunta1">1.-edad</string>
+    <string name="p1r1">17 a 20</string>
+    <string name="p1r2">mas de 20</string>
+
+    <string name="pregunta2">2.-semestre</string>
+    <string name="p1r1.2">1er-3er</string>
+    <string name="p1r2.2">4to-6to</string>
+    <string name="p1r3.2">7to-9no</string>
+
+    <string name="pregunta3">3.-promedio</string>
+    <string name="p1r1.3">80 o menos</string>
+    <string name="p1r2.3">81 o mas</string>
+
+    <string name="pregunta4">4.-tipo de carrera</string>
+    <string name="p1r1.4">ingenieria</string>
+    <string name="p1r2.4">licenciatura</string>
+
+    <string name="pregunta5">5.-¿Qué es un crédito académico?</string>
+    <string name="p1r1.5">Una unidad de medida</string>
+    <string name="p1r2.5">Un tipo de beca</string>
+    <string name="p1r3.5">Un título universitario</string>
+
+    <string name="pregunta6">6.-¿Qué es una tutoría?</string>
+    <string name="p1r1.6">Una clase adicional para revisar material</string>
+    <string name="p1r2.6">Una reunión con el maestro para discutir</string>
+
+    <string name="pregunta7">7.-¿Qué es un título universitario?</string>
+    <string name="p1r1.7">Un certificado de asistencia</string>
+    <string name="p1r2.7">Un reconocimiento académico</string>
+
+
+
+
+
+</resources>
