@@ -252,6 +252,63 @@
                 android:textSize="15sp"
                 android:text="@string/p1r2.7" />
         </RadioGroup>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:text="@string/pregunta8"
+            android:layout_marginTop="20dp"
+            android:textSize="18sp"
+            android:textColor="@color/black" />
+
+        <RadioGroup
+            android:id="@+id/pregunta1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <RadioButton
+                android:id="@+id/p1r1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:text="@string/p1r18" />
+            <RadioButton
+                android:id="@+id/p1r2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:text="@string/p1r28" />
+        </RadioGroup>
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:text="@string/pregunta9"
+            android:layout_marginTop="20dp"
+            android:textSize="18sp"
+            android:textColor="@color/black" />
+
+        <RadioGroup
+            android:id="@+id/pregunta2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <RadioButton
+                android:id="@+id/p2r1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:text="@string/p2r19" />
+            <RadioButton
+                android:id="@+id/p2r2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:text="@string/p2r29" />
+        </RadioGroup>
+
 
 
 
