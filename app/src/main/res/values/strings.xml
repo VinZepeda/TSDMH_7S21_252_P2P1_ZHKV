@@ -34,6 +34,54 @@
     <string name="p1r1.7">Un certificado de asistencia</string>
     <string name="p1r2.7">Un reconocimiento académico</string>
 
+    <string name="pregunta8">8.- ¿Qué área es fundamental en la Ingeniería en Sistemas Computacionales?</string>
+    <string name="p1r18">Programación y desarrollo de software</string>
+    <string name="p1r28">Diseño gráfico y animación</string>
+
+    <string name="pregunta9">9.- ¿Qué lenguaje de programación se utiliza frecuentemente en Android?</string>
+    <string name="p1r19">Kotlin</string>
+    <string name="p1r29">Swift</string>
+
+    <string name="pregunta11">11.- ¿Qué es un algoritmo?</string>
+    <string name="p1r111">Una serie de pasos para resolver un problema</string>
+    <string name="p1r211">Un tipo de hardware</string>
+
+    <string name="pregunta12">12.- ¿Qué es la programación orientada a objetos?</string>
+    <string name="p1r112">Modelo de programación basado en objetos</string>
+    <string name="p1r212">Una técnica de diseño gráfico</string>
+
+    <string name="pregunta13">13.- ¿Cuál es la función principal de un compilador?</string>
+    <string name="p1r113">Traducir código fuente a código ejecutable</string>
+    <string name="p1r213">Crear bases de datos</string>
+
+    <string name="pregunta14">14.- ¿Qué significa SQL?</string>
+    <string name="p1r114">Structured Query Language</string>
+    <string name="p1r214">Simple Quick Logic</string>
+
+    <string name="pregunta15">15.- ¿Cuál de estos es un lenguaje de programación de bajo nivel?</string>
+    <string name="p1r115">Ensablador</string>
+    <string name="p1r215">Python</string>
+
+    <string name="pregunta16">16.- ¿Qué es un sistema operativo?</string>
+    <string name="p1r116">Software que administra los recursos de una computadora</string>
+    <string name="p1r216">Una aplicación de oficina</string>
+
+    <string name="pregunta17">17.- ¿Qué es la inteligencia artificial?</string>
+    <string name="p1r117">Capacidad de una máquina para imitar la inteligencia humana</string>
+    <string name="p1r217">Diseñar circuitos eléctricos</string>
+
+    <string name="pregunta18">18.- ¿Qué es un servidor web?</string>
+    <string name="p1r118">Equipo que entrega contenido web a los clientes</string>
+    <string name="p1r218">Un tipo de base de datos</string>
+
+    <string name="pregunta19">19.- ¿Cuál es la función de una red LAN?</string>
+    <string name="p1r119">Conectar computadoras en un área local</string>
+    <string name="p1r219">Enviar correos electrónicos automáticamente</string>
+
+    <string name="pregunta20">20.- ¿Qué es la programación recursiva?</string>
+    <string name="p1r120">Cuando una función se llama a sí misma</string>
+    <string name="p1r220">Una técnica de diseño gráfico</string>
+
 
 
 
