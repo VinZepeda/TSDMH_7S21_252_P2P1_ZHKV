@@ -265,7 +265,10 @@
         <RadioGroup
             android:id="@+id/pregunta1"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content">
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="16dp"
+            android:gravity="center">
             <RadioButton
                 android:id="@+id/p1r1"
                 android:layout_width="wrap_content"
