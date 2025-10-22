@@ -66,24 +66,7 @@
     <string name="p1r116">Software que administra los recursos de una computadora</string>
     <string name="p1r216">Una aplicación de oficina</string>
 
-    <string name="pregunta17">17.- ¿Qué es la inteligencia artificial?</string>
-    <string name="p1r117">Capacidad de una máquina para imitar la inteligencia humana</string>
-    <string name="p1r217">Diseñar circuitos eléctricos</string>
-
-    <string name="pregunta18">18.- ¿Qué es un servidor web?</string>
-    <string name="p1r118">Equipo que entrega contenido web a los clientes</string>
-    <string name="p1r218">Un tipo de base de datos</string>
-
-    <string name="pregunta19">19.- ¿Cuál es la función de una red LAN?</string>
-    <string name="p1r119">Conectar computadoras en un área local</string>
-    <string name="p1r219">Enviar correos electrónicos automáticamente</string>
-
-    <string name="pregunta20">20.- ¿Qué es la programación recursiva?</string>
-    <string name="p1r120">Cuando una función se llama a sí misma</string>
-    <string name="p1r220">Una técnica de diseño gráfico</string>
-
-
-
+   
 
 
 </resources>
