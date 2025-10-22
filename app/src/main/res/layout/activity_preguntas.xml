@@ -304,7 +304,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:textSize="15sp"
-                android:text="@string/p2r19" />
+                android:text="@string/p1r19" />
             <RadioButton
                 android:id="@+id/p2r2"
                 android:layout_width="wrap_content"
